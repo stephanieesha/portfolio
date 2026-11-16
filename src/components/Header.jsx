@@ -9,6 +9,7 @@ export default function Header() {
           <a href="#skills">Skills</a>
           <a href="#work">Projects</a>
           <a href="#writing">Articles</a>
+          <a href="#about">About</a>
           <a href="#contact">Contact Me</a>
           <a href={`mailto:${social.email}`}>Email</a>
         </nav>
