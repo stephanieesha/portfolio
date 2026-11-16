@@ -26,7 +26,7 @@ export default function Hero() {
           <p className="hero-subheadline">Senior QA Engineer</p>
           <p className="hero-body">
             I lead QA strategy, build automation frameworks, leverage AI-powered
-            testing practices, and ship software that solve real world problems.
+            testing practices, and ship quality software.
           </p>
         </div>
 
